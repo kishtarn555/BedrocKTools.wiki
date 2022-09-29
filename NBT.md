@@ -6,6 +6,11 @@ You can read more about NBTs here: (https://wiki.vg/NBT).
 
 We represent an NBT structure using NbtElement objects that have the hierarchy through references.
 
+# NbtTag
+> BedrockTools.Nbt.NbtTag
+
+It is a byte enum that represents the types of NBT tags available, you can read more about them in here: https://wiki.vg/NBT#Specification 
+
 # NbtElement 
 > BedrockTools.Nbt.NbtElement
 
