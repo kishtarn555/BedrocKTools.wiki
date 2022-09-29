@@ -8,6 +8,10 @@ We represent an NBT structure using NbtElement objects that have the hierarchy t
 
 # NbtTag
 > BedrockTools.Nbt.NbtTag
+
+
+It is a byte enum that represents the types of NBT tags available, you can read more about them in here: https://wiki.vg/NBT#Specification 
+
 ```cs
 public enum NbtTag : byte {
         TAG_End = 0x00,
@@ -25,8 +29,6 @@ public enum NbtTag : byte {
         TAG_Long_Array = 0x0C
     }
 ```
-
-It is a byte enum that represents the types of NBT tags available, you can read more about them in here: https://wiki.vg/NBT#Specification 
 
 # NbtElement 
 > BedrockTools.Nbt.NbtElement
