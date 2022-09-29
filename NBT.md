@@ -36,15 +36,15 @@ public enum NbtTag : byte {
 This is the abstract base class of all NBT Objects.
 
 ## Properties
-| Name | Data Type | Description |
-| ---- | ---- | ---- |
-| Tag | Readonly NbtTag | It is what type of NbtTag this object represents. |
+| Name | Description |
+| ---- |  ---- |
+| NbtTag **Tag** | It is what type of NbtTag this object represents. It is readonly.|
 
 ## Methods
 | Name | Description |
 | ---- | ---- |
-| WriteValue(System.IO.BinaryWriter) |   Writes the uncompressed value of the NBT to the Binary Writer. |
-| ToString() | Returns the [sNBT](https://minecraft.fandom.com/wiki/NBT_format#SNBT_format) representation. (NOT IMPLEMENTED YET) |
+| void **WriteValue**(System.IO.BinaryWriter) |   Writes the uncompressed value of the NBT to the Binary Writer. |
+| string **ToString**() | Returns the [sNBT](https://minecraft.fandom.com/wiki/NBT_format#SNBT_format) representation. (NOT IMPLEMENTED YET) |
 
 # NbtPrimitive&lt;T&gt;
 > BedrockTools.Nbt.NbtPrimitive
@@ -56,13 +56,13 @@ This is the abstract base class for all primitive NBT objects, this contain a si
 ## Properties
 | Name | Description |
 | ---- | ---- |
-| Value | It is the read-only value stored by the NBT. |
+| T **Value** | It is the read-only value stored by the NBT. |
 
 ## Constructors
 
 | Name | Description |
 | ---- | ---- |
-| NbtPrimitive(T) | Creates an NbtPrimitive with the value received as argument. |
+| **NbtPrimitive**(T) | Creates an NbtPrimitive with the value received as argument. |
 
 ## Primitives
 The following are all NbtPrimitives:
