@@ -40,8 +40,14 @@ This is the abstract base class for all primitive NBT objects, this contain a si
 | ---- | ---- |
 | NbtPrimitive(T) | Creates an NbtPrimitive with the value received as argument. |
 
-## ChildClases:
-The following are all NbtPrimitives
+## Primitives
+The following are all NbtPrimitives:
 | Name | Inheritance | Tag |
 | ---- | ---- | ---- |
-| NbtByte | NbtPrimitive&lt;byte&gt;
+| NbtByte | NbtPrimitive&lt;byte&gt; | NbtTag.TAG_Byte |
+| NbtShort | NbtPrimitive&lt;short&gt; | NbtTag.TAG_Short |
+| NbtInt | NbtPrimitive&lt;int&gt; | NbtTag.TAG_Int |
+| NbtLong | NbtPrimitive&lt;long&gt; | NbtTag.TAG_Long |
+| NbtString | NbtPrimitive&lt;byte&gt; | NbtTag.TAG_String |
+
+Float and Double are yet to be implemented.
