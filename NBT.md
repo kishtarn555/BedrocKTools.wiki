@@ -72,6 +72,6 @@ The following are all NbtPrimitives:
 | NbtShort | NbtPrimitive&lt;short&gt; | NbtTag.TAG_Short |
 | NbtInt | NbtPrimitive&lt;int&gt; | NbtTag.TAG_Int |
 | NbtLong | NbtPrimitive&lt;long&gt; | NbtTag.TAG_Long |
-| NbtString | NbtPrimitive&lt;byte&gt; | NbtTag.TAG_String |
+| NbtString | NbtPrimitive&lt;string&gt; | NbtTag.TAG_String |
 
 Float and Double are yet to be implemented.
