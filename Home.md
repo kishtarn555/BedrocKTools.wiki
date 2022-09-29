@@ -2,8 +2,6 @@ Welcome to the BedrocKTools wiki!
 
 Here you can find information and documentation on the BedrocKTools Library.
 
-As of September 29, 2022, Currently this wiki represents what the features will be, kind of like a development target.
-
 # Getting started
 
 TODO
