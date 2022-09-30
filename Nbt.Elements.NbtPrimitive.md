@@ -1,6 +1,6 @@
 # NbtPrimitive&lt;T&gt;
-> [BedrockTools.Nbt.Elements.NbtPrimitive](Nbt_Elements_NbtPrimitive)
-> > [BedrockTools.Nbt.Elements.NbtElement](Nbt_Elements_NbtElement)
+> [BedrockTools.Nbt.Elements.NbtPrimitive](Nbt.Elements.NbtPrimitive)
+> > [BedrockTools.Nbt.Elements.NbtElement](Nbt.Elements.NbtElement)
 
 ```cs
 public class NbtPrimitive<T>
