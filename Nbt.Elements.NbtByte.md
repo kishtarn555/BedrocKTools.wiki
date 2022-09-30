@@ -21,7 +21,7 @@ Represents a NBT that stores a signed byte.
 
 | Definition | Description |
 | ---- | ---- |
-| [NbtTag](Nbt_NbtTag) **Tag** | `Readonly` Returns NbtTag.TAG_Byte |
+| [NbtTag](Nbt.NbtTag) **Tag** | `Readonly` Returns NbtTag.TAG_Byte |
 | sbyte **Value** | `Readonly` Returns the value it holds. |
 
 
