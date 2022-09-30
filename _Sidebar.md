@@ -18,6 +18,7 @@
     * [NbtLong](Nbt.Elements.NbtLong)
 
    </details>
+ * [NbtTag](Nbt.NbtTag)
 
 </details>
 
