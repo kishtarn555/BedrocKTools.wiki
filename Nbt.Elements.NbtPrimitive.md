@@ -19,7 +19,7 @@ Represents a Nbt that holds a primitive type, you can find a list of primitives 
 
 | Definition | Description |
 | ---- | ---- |
-| [NbtTag](Nbt_NbtTag) **Tag** | `Readonly` Returns which Nbt type this object represents |
+| [NbtTag](Nbt.NbtTag) **Tag** | `Readonly` Returns which Nbt type this object represents |
 | T **Value** | `Readonly` Returns the value it holds. |
 
 
