@@ -5,7 +5,7 @@
 ## Classes
 
 <details>
-<summary<a href="Nbt">Nbt</a></summary>
+<summary><a href="Nbt">Nbt</a></summary>
 
  * <details>
    <summary>Elements</summary>
