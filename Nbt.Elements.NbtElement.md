@@ -1,5 +1,5 @@
 # NbtElement
-> [BedrockTools.Nbt.Elements.NbtElement](Nbt_Elements_NbtElement)
+> [BedrockTools.Nbt.Elements.NbtElement](Nbt.Elements.NbtElement)
 
 **Abstract** class that's the base of every Nbt object.
 
