@@ -90,7 +90,7 @@ This is the abstract base class for all primitive NBT objects, this contain a si
 The following are all NbtPrimitives, all in namespace BedrockTools.Nbt.Elements:
 | Name | Inheritance | Tag |
 | ---- | ---- | ---- |
-| NbtByte | NbtPrimitive&lt;byte&gt; | NbtTag.TAG_Byte |
+| NbtByte | NbtPrimitive&lt;sbyte&gt; | NbtTag.TAG_Byte |
 | NbtShort | NbtPrimitive&lt;short&gt; | NbtTag.TAG_Short |
 | NbtInt | NbtPrimitive&lt;int&gt; | NbtTag.TAG_Int |
 | NbtLong | NbtPrimitive&lt;long&gt; | NbtTag.TAG_Long |
