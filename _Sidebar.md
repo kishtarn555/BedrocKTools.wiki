@@ -11,6 +11,7 @@
    <summary>Elements</summary>
 
     * [NbtElement](Nbt.Elements.NbtElement)
+    * [NbtPrimitive](Nbt.Elements.NbtPrimitive)
 
    </details>
 
