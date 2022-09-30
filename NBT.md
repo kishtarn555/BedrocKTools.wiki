@@ -44,7 +44,7 @@ This is the abstract base class of all NBT Objects.
 | Name | Description |
 | ---- | ---- |
 | void **WriteValue**(System.IO.BinaryWriter) |   Writes the uncompressed value of the NBT to the Binary Writer. |
-| string **ToString**() | Returns the [sNBT](https://minecraft.fandom.com/wiki/NBT_format#SNBT_format) representation. (NOT IMPLEMENTED YET) |
+| string **ToString**() | Returns the [sNBT](https://minecraft.fandom.com/wiki/NBT_format#SNBT_format) representation.  |
 
 # NbtPrimitive&lt;T&gt;
 > BedrockTools.Nbt.NbtPrimitive
