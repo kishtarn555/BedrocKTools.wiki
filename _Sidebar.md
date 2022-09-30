@@ -16,6 +16,7 @@
 
 </details>
 
-# Dev
+## Dev
 
-[Road Map](dev_Roadmap)
+* [Development guidelines](dev_guidelines)
+* [Road Map](dev_Roadmap)
