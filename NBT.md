@@ -30,6 +30,28 @@ public enum NbtTag : byte {
     }
 ```
 
+# SNbtParser&lt;T&gt;
+> BedrockTools.Nbt.Util.SNbtParser
+
+It is a class that helps with the parsing from a string containing an SNBT to a NBT object.
+
+## Generic
+
+It is a generic class, where T must be a subclass of NBTCompoundBase, it will use this type for compound objects.
+
+## Constructors
+
+| Definition | Description |
+| ---- | ---- |
+| SNbtParse&lt;T&gt;(string)  | Creates an SNBT parser, it receives the SNBT as its argument |
+
+
+## Methods
+| Definition | Description |
+| ---- | ---- |
+| NbtElement **Parse**() | Returns the NbtElement representation of the SNBT, if the SNBT string code is incorrect, it may throw. |
+
+
 # NbtElement 
 > BedrockTools.Nbt.Elements.NbtElement
 
@@ -75,23 +97,3 @@ The following are all NbtPrimitives, all in namespace BedrockTools.Nbt.Elements:
 | NbtString | NbtPrimitive&lt;string&gt; | NbtTag.TAG_String |
 
 Float and Double are yet to be implemented.
-
-# SNbtParser&lt;T&gt;
-
-It is a class that helps with the parsing from a string containing an SNBT to a NBT object.
-
-## Generic
-
-It is a generic class, where T must be a subclass of NBTCompoundBase, it will use this type for compound objects.
-
-## Constructors
-
-| Definition | Description |
-| ---- | ---- |
-| SNbtParse&lt;T&gt;(string)  | Creates an SNBT parser, it receives the SNBT as its argument |
-
-
-## Methods
-| Definition | Description |
-| ---- | ---- |
-| NbtElement **Parse**() | Returns the NbtElement representation of the SNBT, if the SNBT string code is incorrect, it may throw. |
