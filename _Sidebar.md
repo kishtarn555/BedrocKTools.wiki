@@ -10,7 +10,7 @@
  * <details>
    <summary>Elements</summary>
 
-    * [NbtElement](Nbt_Elements_NbtElement)
+    * [NbtElement](Nbt.Elements.NbtElement)
 
    </details>
 
@@ -18,5 +18,5 @@
 
 ## Dev
 
-* [Development guidelines](dev_guidelines)
+* [Development guidelines](dev.guidelines)
 * [Road Map](dev_Roadmap)
