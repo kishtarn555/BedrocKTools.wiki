@@ -31,7 +31,7 @@ public enum NbtTag : byte {
 ```
 
 # NbtElement 
-> BedrockTools.Nbt.NbtElement
+> BedrockTools.Nbt.Elements.NbtElement
 
 This is the abstract base class of all NBT Objects.
 
@@ -47,7 +47,7 @@ This is the abstract base class of all NBT Objects.
 | string **ToString**() | Returns the [sNBT](https://minecraft.fandom.com/wiki/NBT_format#SNBT_format) representation.  |
 
 # NbtPrimitive&lt;T&gt;
-> BedrockTools.Nbt.NbtPrimitive
+> BedrockTools.Nbt.Elements.NbtPrimitive
 > Inherits: BedrockTools.Nbt.NbtElement
 
 This is the abstract base class for all primitive NBT objects, this contain a single primitive value such as a  byte, short, int, long, float, double. 
@@ -65,7 +65,7 @@ This is the abstract base class for all primitive NBT objects, this contain a si
 | **NbtPrimitive**(T) | Creates an NbtPrimitive with the value received as argument. |
 
 ## Primitives
-The following are all NbtPrimitives:
+The following are all NbtPrimitives, all in namespace BedrockTools.Nbt.Elements:
 | Name | Inheritance | Tag |
 | ---- | ---- | ---- |
 | NbtByte | NbtPrimitive&lt;byte&gt; | NbtTag.TAG_Byte |
@@ -75,3 +75,23 @@ The following are all NbtPrimitives:
 | NbtString | NbtPrimitive&lt;string&gt; | NbtTag.TAG_String |
 
 Float and Double are yet to be implemented.
+
+# SNbtParser&lt;T&gt;
+
+It is a class that helps with the parsing from a string containing an SNBT to a NBT object.
+
+## Generic
+
+It is a generic class, where T must be a subclass of NBTCompoundBase, it will use this type for compound objects.
+
+## Constructors
+
+| Definition | Description |
+| ---- | ---- |
+| SNbtParse&lt;T&gt;(string)  | Creates an SNBT parser, it receives the SNBT as its argument |
+
+
+## Methods
+| Definition | Description |
+| ---- | ---- |
+| NbtElement **Parse**() | Returns the NbtElement representation of the SNBT, if the SNBT string code is incorrect, it may throw. |
