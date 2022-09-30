@@ -12,6 +12,10 @@
 
     * [NbtElement](Nbt.Elements.NbtElement)
     * [NbtPrimitive](Nbt.Elements.NbtPrimitive)
+    * [NbtByte](Nbt.Elements.NbtByte)
+    * [NbtShort](Nbt.Elements.NbtShort)
+    * [NbtInt](Nbt.Elements.NbtInt)
+    * [NbtLong](Nbt.Elements.NbtLong)
 
    </details>
 
