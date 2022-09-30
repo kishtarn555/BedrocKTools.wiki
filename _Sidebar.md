@@ -1,4 +1,9 @@
+## NavBar
+
 [Getting Started]()
+
+## Classes
+
 <details>
 <summary<a href="Nbt">Nbt</a></summary>
 
