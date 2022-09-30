@@ -16,7 +16,6 @@
     * [NbtShort](Nbt.Elements.NbtShort)
     * [NbtInt](Nbt.Elements.NbtInt)
     * [NbtLong](Nbt.Elements.NbtLong)
-
    </details>
  * [NbtTag](Nbt.NbtTag)
 
