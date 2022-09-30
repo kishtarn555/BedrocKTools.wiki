@@ -18,5 +18,5 @@
 
 ## Dev
 
-* [Development guidelines](dev.guidelines)
-* [Road Map](dev.Roadmap)
+* [Development guidelines](Dev.Guidelines)
+* [Road Map](Dev.Roadmap)
