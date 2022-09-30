@@ -7,7 +7,7 @@
 
 | Definition | Description |
 | ---- | ---- |
-| NbtTag **Tag** | `Readonly` Returns which nbt type this object represents |
+| [NbtTag](Nbt_NbtTag) **Tag** | `Readonly` Returns which nbt type this object represents |
 
 
 ## Methods
