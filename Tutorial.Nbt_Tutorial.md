@@ -1,5 +1,5 @@
 # NBT Tutorial
-> ❓ This page can be improved
+> ⚠️ This page is WIP
 
 NBT, (Named Binary Tag) is a tree data structure used by Minecraft for multiple purposes.
 
