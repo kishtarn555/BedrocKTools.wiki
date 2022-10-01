@@ -1,7 +1,7 @@
 # NbtTag
 > [BedrockTools.Nbt.NbtTag](Nbt.NbtTag)
 
-**Enumerator** that represents the possible Nbt types, you can read more [here][wikivg].
+**Enumerator** that represents the possible Nbt datatypes, you can read more [here][wikivg].
 
 ```cs
 public enum NbtTag : byte {
