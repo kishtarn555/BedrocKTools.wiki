@@ -1,4 +1,6 @@
-## NavBar
+# Navigation Menu
+
+## Tutorial
 
 [Getting Started](Tutorial.getting_started)
 
