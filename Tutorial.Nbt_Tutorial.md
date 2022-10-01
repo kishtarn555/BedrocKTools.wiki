@@ -18,18 +18,25 @@ We have different types of NBTs:
 These store a single primitive value (like int, short, float, etc.) and inherit from [NbtPrimitive&lt;T&gt;][NbtPrimitive].
 
 This are:
-* [NbtBye][NbtByte], stores a singed byte.
-* [NbtShort][NbtShort], stores a singed short (Int16).
-* [NbtInt][NbtByte], stores a singed int (Int32).
-* [NbtLong][NbtByte], stores a singed long (Int64).
-* [NbtFloat][NbtFloat], stores a singed float (❗ NOT FULLY IMPLEMENTED YET).
-* [NbtFloat][NbtDouble], stores a singed double (❗ NOT FULLY IMPLEMENTED YET).
+ *  [NbtBye][NbtByte], stores a singed byte.
+ *  [NbtShort][NbtShort], stores a singed short (Int16).
+ *  [NbtInt][NbtByte], stores a singed int (Int32).
+ *  [NbtLong][NbtByte], stores a singed long (Int64).
+ *  [NbtFloat][NbtFloat], stores a singed float (❗ NOT FULLY IMPLEMENTED YET).
+ *  [NbtFloat][NbtDouble], stores a singed double (❗ NOT FULLY IMPLEMENTED YET).
 
-## NbtLists
-* **List**: NbtList store a list of NBTs, 
+## NbtList
+
+[]
+
 # Examples
 
 
 [NbtElement]: Nbt.Elements.NbtElement
 [NbtPrimitive]: Nbt.Elements.NbtPrimitive
-
+[NbtByte]: Nbt.Elements.NbtByte
+[NbtShort]: Nbt.Elements.NbtShort
+[NbtInt]: Nbt.Elements.NbtInt
+[NbtLong]: Nbt.Elements.NbtLong
+[NbtFloat]: Nbt.Elements.NbtFloat
+[NbtDouble]: Nbt.Elements.NbtFloat
