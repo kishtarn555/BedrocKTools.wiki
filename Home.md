@@ -2,20 +2,15 @@ Welcome to the BedrocKTools wiki!
 
 Here you can find information and documentation on the BedrocKTools Library.
 
-# Getting started
+Feel free to use the sidebar as a navigation tool.
 
-TODO
+# Tutorial
 
-# Functionality
-Let's explore the functionality of each Namespace module, what they do and how to use it.
+You can read the tutorial on how to use the library starting here: [Getting Started](Tutorial.getting_started)
 
-## Nbt
-Contains classes that are the backbone of Nbt Objects.
+# Development
 
-You can read more [here](Nbt)
+You can read about development here.
 
-## Image
-Contains all classes which main objective is the usage of images (png, bmp, etc.) in the library, let it be
-
-You can read more here: *[NOT IMPLEMENTED YET]*
-## Mcstructure
+* [Development guidelines](Dev.Guidelines)
+* [Road Map](Dev.Roadmap)
