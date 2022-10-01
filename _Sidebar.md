@@ -1,4 +1,7 @@
+<details>
+<summary>
 # Navigation Menu
+</summary>
 
 ## Tutorial
 
@@ -27,3 +30,7 @@
 
 * [Development guidelines](Dev.Guidelines)
 * [Road Map](Dev.Roadmap)
+
+
+
+</summary>
