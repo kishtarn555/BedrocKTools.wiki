@@ -151,8 +151,24 @@ They are:
 
 [NbtCompound][NbtCompound] is a dictionary of Nbts, a collection of named Nbts.
 
+> 📓 NbtCompound is an abstract class, you'll need to use one of their derived classes, this classes have the same public members, but they have minor differences in they're behaviour. 
+
+| Class | Description |
+| ---- | ---- |
+| NbtCompoundUnordered | The elements are not garantied to be in any particular order. |
+| NbtCompoundSorted | The elements are sorted by the name. |
+| NbtCompoundOrdered | The compounds keeps the insertion order. |
+
+If you don't care about the order, it is recommended to use the Unordered version as it is the fastests. (⚠️ 
+ untested).
 
 # Examples
+
+Creating an example NBT 
+```cs
+NbtCompound element
+
+```
 
 [NbtElement]: Nbt.Elements.NbtElement
 [NbtPrimitive]: Nbt.Elements.NbtPrimitive
