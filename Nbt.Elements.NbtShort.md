@@ -15,14 +15,14 @@ Represents a NBT that stores a short (Int16).
 
 | Definition | Description |
 | ---- | ---- |
-| NbtByte(short) | Receives the value to store and sets `this.Value` to it. |
+| NbtShort(short) | Receives the value to store and sets `this.Value` to it. |
 
 ## Properties
 
 | Definition | Description |
 | ---- | ---- |
 | [NbtTag](Nbt.NbtTag) **Tag** | `Readonly` Returns NbtTag.TAG_Short |
-| sbyte **Value** | `Readonly` Returns the value it holds. |
+| short **Value** | `Readonly` Returns the value it holds. |
 
 
 ## Methods
