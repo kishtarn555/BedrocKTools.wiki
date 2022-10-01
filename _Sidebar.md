@@ -1,6 +1,6 @@
 ## NavBar
 
-[Getting Started](Getting_Started)
+[Getting Started](Tutorial.getting_started)
 
 ## Classes
 
