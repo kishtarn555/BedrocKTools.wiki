@@ -1,6 +1,8 @@
 <details>
 <summary>
+
 # Navigation Menu
+
 </summary>
 
 ## Tutorial
