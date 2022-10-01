@@ -166,9 +166,21 @@ If you don't care about the order, it is recommended to use the Unordered versio
 
 Creating an example NBT 
 ```cs
-NbtCompound element
-
+NbtCompound root = new NbtCompoundOrdered() {
+  {"name", (NbtString)"NbtExample"},
+  {"version", NbtList.FromInts(1,19,3,0)},
+  {
+    "nested", 
+    new NbtCompoundOrdered() {
+      {"data", (NbtInt)10}
+    }
+  }
+};
+Console.WriteLine(root);
 ```
+Outputs:
+
+    {name:"NbtExample",version:[1,19,3,0],nested:{data:10s}}
 
 [NbtElement]: Nbt.Elements.NbtElement
 [NbtPrimitive]: Nbt.Elements.NbtPrimitive
