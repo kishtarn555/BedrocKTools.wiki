@@ -1,4 +1,4 @@
-# NbtByte
+# NbtShort
 > [BedrockTools.Nbt.Elements.NbtShort](Nbt.Elements.NbtShort)
 >
 > Inherit
