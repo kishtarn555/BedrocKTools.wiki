@@ -3,7 +3,8 @@
 
 ## Tutorial
 
-[Getting Started](Tutorial.getting_started)
+* [Getting Started](Tutorial.getting_started)
+* [NBT Tutorial](Tutorial.Nbt_Tutorial)
 
 ## Classes
 
