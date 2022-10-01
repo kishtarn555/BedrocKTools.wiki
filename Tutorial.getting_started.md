@@ -1,7 +1,7 @@
-# Getting Started
-
 > ⚠️ This page is Work In Progress
+This page has the objective of explaining how to use this library.
 
+# Installation
 First you'll need to add this library to your project, you can download using the following links:
 
 * Github Release [PENDING]
