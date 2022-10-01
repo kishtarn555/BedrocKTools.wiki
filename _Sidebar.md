@@ -20,6 +20,9 @@
     * [NbtShort](Nbt.Elements.NbtShort)
     * [NbtInt](Nbt.Elements.NbtInt)
     * [NbtLong](Nbt.Elements.NbtLong)
+    * [NbtFloat](Nbt.Elements.NbtFloat)
+    * [NbtDouble](Nbt.Elements.NbtDouble)
+    * [NbtString](Nbt.Elements.NbtString)
    </details>
  * [NbtTag](Nbt.NbtTag)
 
