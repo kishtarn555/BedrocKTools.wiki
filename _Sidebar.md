@@ -1,9 +1,5 @@
 <details>
-<summary>
-
-# Navigation Menu
-
-</summary>
+<summary><b>Navigation</b></summary>
 
 ## Tutorial
 
