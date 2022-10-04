@@ -28,6 +28,13 @@
 
 </details>
 
+<details>
+<summary>Structure</summary>
+
+* [BlockPalette](Structure.BlockPalette)
+* [McStructure](Structure.BlockPalette)
+
+</details>
 ## Dev
 
 * [Development guidelines](Dev.Guidelines)
