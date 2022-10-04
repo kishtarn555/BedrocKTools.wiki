@@ -35,6 +35,7 @@
 * [McStructure](Structure.BlockPalette)
 
 </details>
+
 ## Dev
 
 * [Development guidelines](Dev.Guidelines)
