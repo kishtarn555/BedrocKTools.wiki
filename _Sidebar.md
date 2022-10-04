@@ -32,7 +32,7 @@
 <summary>Structure</summary>
 
 * [BlockPalette](Structure.BlockPalette)
-* [McStructure](Structure.BlockPalette)
+* [McStructure](Structure.McStructure)
 
 </details>
 
