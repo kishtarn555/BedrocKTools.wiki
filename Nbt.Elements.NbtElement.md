@@ -16,6 +16,6 @@
 | ---- | ---- |
 | void **WriteTag**([System.IO.BinaryWriter][BW]) | Writes the Tag Type to the BinaryWriter |
 | void **WriteValue**([System.IO.BinaryWriter][BW]) | Writes the data this Nbt holds to the BinaryWriter |
-| string **ToString**() | Returns the SNBT representation |
+| string **ToNbt**() | Returns the SNBT representation |
 
 [BW]: https://learn.microsoft.com/en-us/dotnet/api/system.io.binarywriter?view=net-6.0
