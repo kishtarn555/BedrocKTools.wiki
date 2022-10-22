@@ -169,12 +169,9 @@ Creating an example NBT
 NbtCompound root = new NbtCompoundOrdered() {
   {"name", (NbtString)"NbtExample"},
   {"version", NbtList.FromInts(1,19,3,0)},
-  {
-    "nested", 
-    new NbtCompoundOrdered() {
+  {"nested", new NbtCompoundOrdered() {
       {"data", (NbtInt)10}
-    }
-  }
+  }}
 };
 Console.WriteLine(root);
 ```
