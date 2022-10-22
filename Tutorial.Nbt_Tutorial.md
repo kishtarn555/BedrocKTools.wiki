@@ -31,7 +31,7 @@ These store a single primitive value (like int, short, float, etc.) and inherit 
  *  [NbtLong][NbtLong], stores a singed long (Int64).
  *  [NbtString][NbtString], stores a string.
  *  [NbtFloat][NbtFloat], stores a singed float (❗ NOT FULLY IMPLEMENTED YET).
- *  [NbtFloat][NbtDouble], stores a singed double (❗ NOT FULLY IMPLEMENTED YET).
+ *  [NbtDouble][NbtDouble], stores a singed double (❗ NOT FULLY IMPLEMENTED YET).
 </details>
 
 <details>
