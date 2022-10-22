@@ -155,12 +155,12 @@ They are:
 
 | Class | Description |
 | ---- | ---- |
-| NbtCompoundUnordered | The elements are not garantied to be in any particular order. |
+| NbtCompoundUnordered | The elements are not guaranteed to be in any particular order. |
 | NbtCompoundSorted | The elements are sorted by the name. |
 | NbtCompoundOrdered | The compounds keeps the insertion order. |
 
-If you don't care about the order, it is recommended to use the Unordered version as it is the fastests. (⚠️ 
- untested).
+If you don't care about the order, it is recommended to use the Unordered version as it should the fastests. (⚠️ 
+ this claim has not been benchmarked).
 
 # Examples
 
