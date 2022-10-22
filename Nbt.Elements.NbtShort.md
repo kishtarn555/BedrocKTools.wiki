@@ -29,6 +29,4 @@ Represents a NBT that stores a short (Int16).
 
 | Definition | Description |
 | ---- | ---- |
-| void **WriteTag**(System.IO.BinaryWriter) | Writes the Tag Type to the BinaryWriter |
-| void **WriteValue**(System.IO.BinaryWriter) | Writes the data this Nbt holds to the BinaryWriter |
 | string **ToString**() | Returns the SNBT representation |
