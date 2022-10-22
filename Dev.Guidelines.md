@@ -3,7 +3,7 @@
 
 Want to contribute to BedrocKTools? Great! Read here for guidelines on how to contribute.
 
-This repo contains four # projects, each with one purpose:
+This repo contains four C# projects, each with one purpose:
 
 | Folder | Description | 
 | ---- | ----- |
