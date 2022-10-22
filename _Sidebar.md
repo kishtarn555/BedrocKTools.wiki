@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary><b>Navigation</b></summary>
 
 ## Tutorial
