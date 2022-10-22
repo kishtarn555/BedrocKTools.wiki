@@ -24,6 +24,16 @@
     * [NbtDouble](Nbt.Elements.NbtDouble)
     * [NbtString](Nbt.Elements.NbtString)
    </details>
+
+* <details>
+   <summary>IO</summary>
+
+    * [NbtBinaryWriter](Nbt.IO.NbtBinaryWriter)
+    * [NbtWriter](Nbt.IO.NbtWriter)
+    * [SNbtParser](Nbt.IO.SNbtParser)
+    * [SNbtWriter](Nbt.IO.SNbtWriter)
+   </details>
+
  * [NbtTag](Nbt.NbtTag)
 
 </details>
