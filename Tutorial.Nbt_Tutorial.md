@@ -170,7 +170,7 @@ NbtCompound root = new NbtCompoundOrdered() {
   {"name", (NbtString)"NbtExample"},
   {"version", NbtList.FromInts(1,19,3,0)},
   {"nested", new NbtCompoundOrdered() {
-      {"data", (NbtInt)10}
+      {"data", (NbtShort)10}
   }}
 };
 Console.WriteLine(root);
