@@ -12,6 +12,10 @@ This repo contains four C# projects, each with one purpose:
 | BedrockToolsMSTest | Unit test for BedrockTools |
 | TestConsole | This is used for things I'm working on, your pr must NOT contain changes here. |
 
+# Unit test
+Make sure to run all tests before any PR. 
+
+If adding new features, also add their unit tests.
 
 
 
