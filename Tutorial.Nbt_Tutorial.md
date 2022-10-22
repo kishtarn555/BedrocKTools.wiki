@@ -162,6 +162,25 @@ They are:
 If you don't care about the order, it is recommended to use the Unordered version as it should the fastests. (⚠️ 
  this claim has not been benchmarked).
 
+<details>
+<summary><b>IDictionary</b></summary>
+
+NbtCompound implements interface IDictionary&lt;string, Nbtelement&gt; so you can use it as any [IDictionary][IDictionary].
+
+```cs
+//Collection initializer
+NbtCompound compound = new NbtCompoundOrdered() {
+    {"value1", (NbtInt) 1},
+    {"value2", (NbtShort) 2}
+};
+
+//Iterating
+foreach(KeyValuePair<string, NbtElement> kvp in compound) {
+    Console.write(kvp.Key);
+}
+```
+</details>
+
 # Examples
 
 Creating an example NBT 
@@ -192,3 +211,4 @@ Outputs:
 [NbtCompound]: Nbt.Elements.NbtCompound
 [NbtTag]: Nbt.NbtTag
 [IList]: https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ilist-1?view=net-6.0
+[IDictionary]: https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2?view=net-6.0
