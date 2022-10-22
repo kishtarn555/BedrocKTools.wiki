@@ -1,7 +1,18 @@
 # Development guidelines.
+> ⚠️ This page is a Work In Progress
 
 Want to contribute to BedrocKTools? Great! Read here for guidelines on how to contribute.
 
-> ⚠️ This page is a Work In Progress
+This repo contains four # projects, each with one purpose:
 
-Use Unittest
+| Folder | Description | 
+| ---- | ----- |
+| BedrockTools | This contains the library project |
+| BedrockTools_Build | Code for autogenerating files |
+| BedrockToolsMSTest | Unit test for BedrockTools |
+| TestConsole | This is used for things I'm working on, your pr must NOT contain changes here. |
+
+
+
+
+
