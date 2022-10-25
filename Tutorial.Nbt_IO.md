@@ -4,3 +4,5 @@ Having the Nbt in memory is good and useful, but we may also require to write th
 
 ## Writing SNbt
 To write it in it's string format to a TextWriter, you can just create an [SNbtWriter][SNbtWriter]
+
+[SNbtWriter]: Nbt.IO.SNbtWriter
