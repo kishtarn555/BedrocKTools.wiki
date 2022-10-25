@@ -41,6 +41,14 @@
 <details>
 <summary>Structure</summary>
 
+* <details>
+   <summary>Features</summary>
+
+    * [Feature](Structure.Features.Feature)
+    * [StructureFeature](Structure.Features.StructureFeature)
+
+   </details>
+
 * [BlockPalette](Structure.BlockPalette)
 * [McStructure](Structure.McStructure)
 
