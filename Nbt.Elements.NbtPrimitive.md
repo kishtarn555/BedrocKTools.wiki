@@ -1,9 +1,12 @@
 # NbtPrimitive&lt;T&gt;
 > [BedrockTools.Nbt.Elements.NbtPrimitive](Nbt.Elements.NbtPrimitive)
 > > [BedrockTools.Nbt.Elements.NbtElement](Nbt.Elements.NbtElement)
+>
+> Implements
+> > [BedrockTools.Nbt.Elements.INbtValue](Nbt.Elements.INbtValue)
 
 ```cs
-public class NbtPrimitive<T>
+public class NbtPrimitive<T>: NbtElement, INbtValue
 ```
 
 Represents a Nbt that holds a primitive type, you can find a list of primitives below.
