@@ -1,15 +1,18 @@
 # McStructure
 > [BedrockTools.Structure.McStructure](Structure.McStructure)
 > 
-> Implements:
-> >[BedrockTools.Nbt.Extension.INbtParsable](Structure.McStructure)
+> Inherits:
+> >[BedrockTools.Structure.BaseStructure](Structure.BaseStructure)
 
 ```cs
 public class BedrockTools.Structure.McStructure :
-  BedrockTools.Nbt.Extension.INbtParsable<
-    BedrockTools.Nbt.Elements.NbtCompoundOrdered
+    BaseStructure
   > 
 ```
 
-Represents a Minecraft Structure, useful for importing/exporting Minecraft builds across worlds.
+Represents a simple Minecraft Structure, useful for importing/exporting Minecraft builds across worlds.
+
+It stores the raw block information and entity information.
+
+
 
