@@ -25,7 +25,7 @@ These store a single primitive value (like int, short, float, etc.) and inherit 
 <details>
 <summary><b>Show Available Primitives</b></summary>
 
- *  [NbtBye][NbtByte], stores a singed byte.
+ *  [NbtByte][NbtByte], stores a singed byte.
  *  [NbtShort][NbtShort], stores a singed short (Int16).
  *  [NbtInt][NbtInt], stores a singed int (Int32).
  *  [NbtLong][NbtLong], stores a singed long (Int64).
