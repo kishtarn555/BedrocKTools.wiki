@@ -4,7 +4,13 @@
 ## Tutorial
 
 * [Getting Started](Tutorial.getting_started)
-* [NBT Tutorial](Tutorial.Nbt_Tutorial)
+
+<details>
+  <summary>Nbt</summary>
+
+  * [NBT Tutorial](Tutorial.Nbt_Tutorial)
+  * [Writing NBTs](Tutorial.Nbt_IO)
+</details>
 
 ## Classes
 
