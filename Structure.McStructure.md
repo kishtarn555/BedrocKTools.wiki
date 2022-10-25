@@ -5,9 +5,8 @@
 > >[BedrockTools.Structure.BaseStructure](Structure.BaseStructure)
 
 ```cs
-public class BedrockTools.Structure.McStructure :
-    BaseStructure
-  > 
+public class BedrockTools.Structure.McStructure : BedrockTools.Structure.BaseStructure
+  
 ```
 
 Represents a simple Minecraft Structure, useful for importing/exporting Minecraft builds across worlds.
