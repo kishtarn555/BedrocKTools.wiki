@@ -3,6 +3,9 @@
 > 
 > Inherits:
 > >[BedrockTools.Structure.BaseStructure](Structure.BaseStructure)
+> 
+> Inherits Interfaces:
+> >[BedrockTools.Structure.IMcStructure](Structure.IMcStructure)
 
 ```cs
 public class BedrockTools.Structure.McStructure : BedrockTools.Structure.BaseStructure
