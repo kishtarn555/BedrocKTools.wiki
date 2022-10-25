@@ -151,7 +151,7 @@ They are:
 
 [NbtCompound][NbtCompound] is a dictionary of Nbts, a collection of named Nbts.
 
-> 📓 NbtCompound is an abstract class, you'll need to use one of their derived classes, this classes have the same public members, but they have minor differences in they're behaviour. 
+> 📓 NbtCompound is an abstract class, you'll need to use one of their derived classes, this classes have the same public members, but they have differences in they're behaviour. 
 
 | Class | Description |
 | ---- | ---- |
